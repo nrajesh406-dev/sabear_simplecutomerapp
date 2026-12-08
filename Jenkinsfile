@@ -43,11 +43,11 @@ pipeline {
 				-Dsonar.projectKey=Ncodeit \
 				-Dsonar.projectName=Ncodeit \
 				-Dsonar.projectVersion=2.0 \
-				-Dsonar.sources=/var/lib/jenkins/workspace/$JOB_NAME/src/ \
+				-Dsonar.sources=src
 				-Dsonar.binaries=target/classes/com/visualpathit/account/controller/ \
 				-Dsonar.junit.reportsPath=target/surefire-reports \
 				-Dsonar.jacoco.reportPath=target/jacoco.exec \
-				-Dsonar.java.binaries=src/com/room/sample '
+				-Dsonar.java.binaries=target/classes
 				
 		     }
 		}
